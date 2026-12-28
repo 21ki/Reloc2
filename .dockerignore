@@ -1,0 +1,12 @@
+.git
+.github
+.gitignore
+.dockerignore
+Dockerfile
+*.md
+surge
+docs
+reloc-revived
+reloc-state.json
+*.log
+.DS_Store
